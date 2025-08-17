@@ -1,0 +1,281 @@
+/* Main Container Styles */
+.vc-container {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 30px 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+    box-sizing: border-box;
+}
+
+/* Title Styles */
+.vc-title {
+    color: #2c3e50;
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 28px;
+    position: relative;
+    padding-bottom: 15px;
+}
+
+.vc-title::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 3px;
+    background: linear-gradient(90deg, #2ecc71, #3498db);
+}
+
+/* Form Container Styles */
+.vc-form-container {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    position: relative;
+    overflow: hidden;
+}
+
+.vc-form-container::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 5px;
+    height: 100%;
+    background: linear-gradient(to bottom, #2ecc71, #3498db);
+}
+
+/* Form Styles */
+.vc-form {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+/* Input Group Styles */
+.vc-input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.vc-input-group label {
+    font-weight: 600;
+    color: #34495e;
+    font-size: 16px;
+    margin-left: 5px;
+}
+
+.vc-input-group input,
+.vc-select,
+.vc-input-group textarea {
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    background-color: #f9f9f9;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.vc-input-group input:focus,
+.vc-select:focus,
+.vc-input-group textarea:focus {
+    outline: none;
+    border-color: #3498db;
+    box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.2);
+    background-color: #fff;
+}
+
+/* Select Dropdown Styles */
+.vc-select {
+    appearance: none;
+    background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e");
+    background-repeat: no-repeat;
+    background-position: right 15px center;
+    background-size: 1em;
+    padding-right: 40px;
+    cursor: pointer;
+}
+
+/* Textarea Styles */
+.vc-input-group textarea {
+    resize: vertical;
+    min-height: 100px;
+    font-family: inherit;
+}
+
+/* Button Styles */
+.vc-submit-btn {
+    background: linear-gradient(135deg, #2ecc71, #27ae60);
+    color: white;
+    border: none;
+    padding: 14px 20px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    position: relative;
+    overflow: hidden;
+}
+
+.vc-submit-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 8px rgba(0, 0, 0, 0.15);
+}
+
+.vc-submit-btn:active {
+    transform: translateY(0);
+}
+
+.vc-submit-btn:disabled {
+    background: #95a5a6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* Loading Spinner */
+.vc-spinner {
+    display: inline-block;
+    width: 18px;
+    height: 18px;
+    border: 3px solid rgba(255, 255, 255, 0.3);
+    border-radius: 50%;
+    border-top-color: #fff;
+    animation: spin 1s ease-in-out infinite;
+    margin-right: 10px;
+    vertical-align: middle;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+/* Certificate Preview */
+.vc-certificate-preview {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+}
+
+/* Input Error State */
+.vc-input-error {
+    border-color: #e74c3c !important;
+    box-shadow: 0 0 0 2px rgba(231, 76, 60, 0.2);
+    animation: shake 0.5s;
+}
+
+@keyframes shake {
+    0%, 100% { transform: translateX(0); }
+    20%, 60% { transform: translateX(-5px); }
+    40%, 80% { transform: translateX(5px); }
+}
+
+/* Responsive Design */
+@media (min-width: 768px) {
+    .vc-container {
+        flex-direction: row;
+        align-items: flex-start;
+        padding: 40px;
+    }
+    
+    .vc-form-container {
+        flex: 1;
+        max-width: 400px;
+        position: sticky;
+        top: 40px;
+    }
+    
+    .vc-certificate-preview {
+        flex: 2;
+    }
+}
+
+/* Toast Notification Styles */
+.Toastify__toast-container {
+    width: auto;
+    max-width: 500px;
+}
+
+.Toastify__toast {
+    border-radius: 8px;
+    padding: 15px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.Toastify__toast--success {
+    background: linear-gradient(135deg, #2ecc71, #27ae60);
+    color: white;
+}
+
+.Toastify__toast--error {
+    background: linear-gradient(135deg, #e74c3c, #c0392b);
+    color: white;
+}
+
+.Toastify__toast-body {
+    padding: 0;
+    margin: 0;
+}
+
+.Toastify__progress-bar {
+    height: 3px;
+}
+
+.Toastify__progress-bar--success {
+    background: rgba(255, 255, 255, 0.7);
+}
+
+.Toastify__progress-bar--error {
+    background: rgba(255, 255, 255, 0.7);
+}
+
+.Toastify__close-button {
+    color: white;
+    opacity: 0.8;
+    align-self: center;
+}
+
+.Toastify__close-button:hover {
+    opacity: 1;
+}
+/* Date Input Styles */
+.vc-date-input {
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    background-color: #f9f9f9;
+    width: 100%;
+    box-sizing: border-box;
+    font-family: inherit;
+  }
+  
+  .vc-date-input:focus {
+    outline: none;
+    border-color: #3498db;
+    box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.2);
+    background-color: #fff;
+  }
+  
+  /* Adjust spacing for new field */
+  .vc-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px; /* Increased from previous value */
+  }

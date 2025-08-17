@@ -1,0 +1,125 @@
+/* Main Wrapper */
+.cv-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  font-family: 'Times New Roman', serif;
+}
+
+/* Certificate Card */
+.cv-card {
+  width: 100%;
+  max-width: 800px;
+  background: white;
+  border: 1px solid #ddd;
+  padding: 30px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Logo Container - Full Width */
+.cv-logo-container {
+  width: 100%;
+  text-align: center;
+  margin-bottom: 20px;
+  border-bottom: 2px solid #333;
+  padding-bottom: 20px;
+}
+
+.cv-logo-full {
+  max-width: 100%;
+  height: auto;
+  max-height: 100px; /* Adjust as needed */
+}
+
+/* To Address */
+.cv-to-address {
+  margin: 20px 0;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+/* Certificate Body */
+.cv-body {
+  margin-top: 20px;
+}
+
+.cv-salutation {
+  margin-bottom: 15px;
+  font-style: italic;
+}
+
+.cv-intro {
+  margin-bottom: 20px;
+  text-align: justify;
+  line-height: 1.5;
+}
+
+/* Inspection Table */
+.cv-inspection-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+  font-size: 14px;
+}
+
+.cv-inspection-table th,
+.cv-inspection-table td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: center;
+}
+
+.cv-inspection-table th {
+  background-color: #f2f2f2;
+  font-weight: bold;
+}
+
+.cv-inspection-table tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+/* Footer */
+.cv-footer {
+  margin-top: 30px;
+  text-align: right;
+  font-size: 14px;
+  border-top: 1px solid #333;
+  padding-top: 10px;
+}
+
+/* Download Button */
+.cv-action {
+  margin-top: 20px;
+}
+
+.cv-action button {
+  background-color: #2ecc71;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: background-color 0.3s;
+}
+
+.cv-action button:hover {
+  background-color: #27ae60;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .cv-card {
+    padding: 15px;
+  }
+  
+  .cv-inspection-table {
+    font-size: 12px;
+  }
+  
+  .cv-inspection-table th,
+  .cv-inspection-table td {
+    padding: 4px;
+  }
+}

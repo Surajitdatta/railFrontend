@@ -1,0 +1,296 @@
+/* Gas Page Specific Styles - Unique class names to prevent conflicts */
+
+/* Base Container */
+.gas-page-container {
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+}
+
+.gas-page-title {
+  text-align: center;
+  margin-bottom: 1rem;
+  color: #2c3e50;
+  font-size: 1.8rem;
+  font-weight: 600;
+}
+
+/* Header Section */
+.gas-header-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+/* Dashboard Grid */
+.gas-dashboard-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+@media (max-width: 768px) {
+  .gas-dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Panel Styles */
+.gas-panel-title {
+  color: #2c3e50;
+  font-size: 1.4rem;
+  margin-bottom: 1.5rem;
+  font-weight: 600;
+}
+
+.gas-stats-panel,
+.gas-form-panel,
+.gas-data-section {
+  background: white;
+  border-radius: 8px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Statistics Grid */
+.gas-stats-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.gas-stat-card {
+  background: #f8f9fa;
+  border-radius: 6px;
+  padding: 1rem;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.gas-stat-card:hover {
+  transform: translateY(-3px);
+}
+
+.gas-stat-value {
+  font-size: 2rem;
+  font-weight: bold;
+  margin: 0.5rem 0;
+  color: #2c3e50;
+}
+
+.gas-stat-sub {
+  color: #6c757d;
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+.gas-chart-container {
+  grid-column: span 2;
+  height: 250px;
+  margin-top: 1rem;
+}
+
+/* Form Styles */
+.gas-data-form {
+  background: #f8f9fa;
+  padding: 1.5rem;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+}
+
+.gas-input-group {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.gas-form-input {
+  padding: 0.75rem;
+  border: 1px solid #ced4da;
+  border-radius: 4px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  width: 100%;
+}
+
+.gas-form-input:focus {
+  outline: none;
+  border-color: #4a90e2;
+  box-shadow: 0 0 0 3px rgba(74, 144, 226, 0.2);
+}
+
+select.gas-form-input {
+  appearance: none;
+  background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e");
+  background-repeat: no-repeat;
+  background-position: right 0.75rem center;
+  background-size: 1rem;
+}
+
+/* Button Styles */
+.gas-submit-btn,
+.gas-reset-btn,
+.gas-pdf-btn,
+.gas-edit-btn,
+.gas-delete-btn {
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-right: 0.5rem;
+}
+
+.gas-submit-btn {
+  background-color: #28a745;
+  color: white;
+}
+
+.gas-submit-btn:hover {
+  background-color: #218838;
+}
+
+.gas-reset-btn {
+  background-color: #6c757d;
+  color: white;
+}
+
+.gas-reset-btn:hover {
+  background-color: #5a6268;
+}
+
+.gas-pdf-btn {
+  background-color: #e74c3c;
+  color: white;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.gas-pdf-btn:hover {
+  background-color: #c0392b;
+}
+
+.gas-pdf-btn::before {
+  content: "📄";
+  font-size: 1.2rem;
+}
+
+.gas-form-actions {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+/* Filter Styles */
+.gas-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  align-items: center;
+}
+
+/* Data List Styles */
+.gas-records-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.gas-record-card {
+  background: white;
+  border-radius: 8px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  animation: gasFadeIn 0.5s ease forwards;
+}
+
+.gas-record-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.gas-record-card p {
+  margin: 0.5rem 0;
+  font-size: 0.95rem;
+}
+
+.gas-record-card p strong {
+  color: #2c3e50;
+  margin-right: 0.5rem;
+}
+
+.gas-record-actions {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.gas-edit-btn {
+  background-color: #17a2b8;
+  color: white;
+  padding: 0.5rem 1rem;
+}
+
+.gas-edit-btn:hover {
+  background-color: #138496;
+}
+
+.gas-delete-btn {
+  background-color: #dc3545;
+  color: white;
+  padding: 0.5rem 1rem;
+}
+
+.gas-delete-btn:hover {
+  background-color: #c82333;
+}
+
+/* Empty State */
+.gas-no-data {
+  grid-column: 1 / -1;
+  text-align: center;
+  color: #6c757d;
+  padding: 2rem;
+}
+
+/* Animation */
+@keyframes gasFadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  .gas-input-group {
+    grid-template-columns: 1fr;
+  }
+  
+  .gas-filters {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  
+  .gas-header-section {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  
+  .gas-pdf-btn {
+    width: 100%;
+    justify-content: center;
+    margin-top: 1rem;
+  }
+}
